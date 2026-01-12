@@ -7,8 +7,8 @@ define('DB_NAME', 'auth_system');
 
 // Email configuration (using your SMTP settings)
 define('SMTP_HOST', 'smtp.gmail.com');
-define('SMTP_USER', 'isaacosah124@gmail.com');
-define('SMTP_PASS', 'qsmcmfmrrwzoikka');
+define('SMTP_USER', 'username');
+define('SMTP_PASS', 'password');
 define('SMTP_SECURE', 'tls');
 define('SMTP_PORT', 587);
 
@@ -75,4 +75,5 @@ function sendVerificationEmail($email, $code) {
         return false;
     }
 }
+
 ?>
